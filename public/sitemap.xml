@@ -1,46 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://villaaurelia.com/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://villaaurelia.com/#stay</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://villaaurelia.com/#the-villa</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://villaaurelia.com/#experiences</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://villaaurelia.com/#gallery</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://villaaurelia.com/#location</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://villaaurelia.com/#contact</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.villaaurelia.in/</loc>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-exterior-01.jpg</image:loc>
+      <image:title>Gated Villa Exterior &amp; Private Entry</image:title>
+      <image:caption>Villa Aurelia private villa exterior with gated entry, boundary wall, and covered terrace pavilion in Tirunelveli</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-hall-01.jpg</image:loc>
+      <image:title>Spacious Common Living Hall</image:title>
+      <image:caption>Villa Aurelia common living hall with sectional sofa, glass-top coffee table, and open gathering space</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-living-room.jpg</image:loc>
+      <image:title>Spacious Living Room Lounge</image:title>
+      <image:caption>Villa Aurelia living room lounge with sectional sofa, area rug, and coffee table</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-bedroom-01.jpg</image:loc>
+      <image:title>Air-Conditioned Bedroom 1</image:title>
+      <image:caption>Air-conditioned Bedroom 1 at Villa Aurelia with wooden double bed, floral bedsheet, and climate cooling</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-bedroom-02.jpg</image:loc>
+      <image:title>Air-Conditioned Bedroom 2</image:title>
+      <image:caption>Air-conditioned Bedroom 2 at Villa Aurelia with wooden bed, open shelving wardrobe, and air conditioning</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-kitchen-01.jpg</image:loc>
+      <image:title>Guest Kitchen &amp; Preparation Area</image:title>
+      <image:caption>Guest kitchen at Villa Aurelia featuring granite countertop, wash sink, and storage shelves</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-toilet-western-01.jpg</image:loc>
+      <image:title>Attached Bathroom Shower Fixture</image:title>
+      <image:caption>Attached bathroom at Villa Aurelia with overhead rainfall shower fixture and ceramic washbasin</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-bathroom-western.jpg</image:loc>
+      <image:title>Western-Style Restroom with Water Heater</image:title>
+      <image:caption>Attached Western restroom at Villa Aurelia with water geyser and clean tiled walls</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-bathroom-indian.jpg</image:loc>
+      <image:title>Indian-Style Restroom with Shower</image:title>
+      <image:caption>Attached Indian-style restroom at Villa Aurelia with shower and floral tile detailing</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.villaaurelia.in/images/villa/villa-aurelia-terrace-night.jpg</image:loc>
+      <image:title>Illuminated Terrace Canopy at Night</image:title>
+      <image:caption>Villa Aurelia illuminated at night with warm lighting across compound wall and rooftop terrace canopy</image:caption>
+    </image:image>
   </url>
 </urlset>
-

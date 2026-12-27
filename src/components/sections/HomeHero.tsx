@@ -60,6 +60,7 @@ export const HomeHero: React.FC = () => {
             </span>
 
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-normal leading-[1.1] text-theme-text-primary tracking-tight mb-4">
+              <span className="sr-only">Villa Aurelia, a private villa in Tirunelveli. </span>
               Your Space. <br />
               Your Moments. <br />
               <span className="text-theme-accent italic">Your Villa.</span>

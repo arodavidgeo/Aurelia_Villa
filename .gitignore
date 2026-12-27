@@ -4,6 +4,7 @@ node_modules
 .pnp.js
 
 # Production build
+/site.xml.original
 dist
 dist-test
 build

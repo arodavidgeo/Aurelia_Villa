@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://villaaurelia.com/sitemap.xml
+Sitemap: https://www.villaaurelia.in/sitemap.xml
 

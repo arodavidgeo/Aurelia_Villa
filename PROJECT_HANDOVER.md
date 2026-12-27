@@ -169,7 +169,6 @@ cp .env.example .env
 | Variable | Description | Default / Example |
 |---|---|---|
 | `VITE_APP_TITLE` | Browser title bar text | `Villa Aurelia — A Boutique Villa Stay` |
-| `VITE_SITE_URL` | Production website URL | `https://villaaurelia.com` |
 | `VITE_PROPERTY_PHONE` | Direct phone number for reservations | `+91 98765 43210` |
 | `VITE_PROPERTY_WHATSAPP`| WhatsApp phone number (country code + number) | `919876543210` |
 | `VITE_PROPERTY_EMAIL` | Enquiry recipient email | `info@villaaurelia.com` |
@@ -214,6 +213,8 @@ create policy "Allow anonymous enquiry submission"
 ---
 
 ## 6. Production Deployment Instructions
+
+The production URL is fixed in vite.config.ts. Keep index.html, public/robots.txt and public/sitemap.xml aligned with https://www.villaaurelia.in/ even on preview builds.
 
 ### Deploy to Vercel
 1. Push repository to GitHub or GitLab.
